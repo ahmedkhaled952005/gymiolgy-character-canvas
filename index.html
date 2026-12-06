@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GYMIOLGY — Character Tab Design Canvas</title>
+  <link rel="icon" type="image/png" href="./assets/brand/favicon.png" />
+  <link rel="stylesheet" href="./fonts.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="studio-bar" id="studioBar">
+    <div class="studio-brand">
+      <img src="./assets/brand/logo-128.webp" alt="GYMIOLGY" />
+      <strong>CHARACTER CANVAS</strong>
+    </div>
+
+    <div class="studio-group">
+      <span class="studio-label">Viewport</span>
+      <button type="button" class="st-pill is-active" data-ctrl="view" data-val="phone">390 px Phone</button>
+      <button type="button" class="st-pill" data-ctrl="view" data-val="wide">1440 px Wide</button>
+      <button type="button" class="st-pill" data-ctrl="view" data-val="matrix">All 8 Matrix</button>
+    </div>
+
+    <span class="studio-sep" aria-hidden="true"></span>
+
+    <div class="studio-group">
+      <span class="studio-label">Lang</span>
+      <button type="button" class="st-pill is-active" data-ctrl="lang" data-val="en">EN (LTR)</button>
+      <button type="button" class="st-pill" data-ctrl="lang" data-val="ar">AR (RTL)</button>
+    </div>
+
+    <span class="studio-sep" aria-hidden="true"></span>
+
+    <div class="studio-group">
+      <span class="studio-label">State</span>
+      <button type="button" class="st-pill is-active" data-ctrl="preset" data-val="mid">Mid (Lv 7 · Adept · 6)</button>
+      <button type="button" class="st-pill" data-ctrl="preset" data-val="new">New (Lv 1 · 0 Marks)</button>
+      <button type="button" class="st-pill" data-ctrl="preset" data-val="female">Female (Lv 9 · Vet)</button>
+      <button type="button" class="st-pill" data-ctrl="preset" data-val="skeleton">Skeleton</button>
+      <button type="button" class="st-pill" data-ctrl="preset" data-val="offline">Offline</button>
+    </div>
+
+    <span class="studio-sep" aria-hidden="true"></span>
+
+    <div class="studio-group">
+      <button type="button" class="st-pill" data-ctrl="rm" data-val="toggle">Reduced Motion</button>
+    </div>
+
+    <nav class="studio-screens" aria-label="Screens">
+      <button type="button" class="st-pill is-active" data-ctrl="screen" data-val="character">1. Character</button>
+      <button type="button" class="st-pill" data-ctrl="screen" data-val="wardrobe">2. Wardrobe</button>
+      <button type="button" class="st-pill" data-ctrl="screen" data-val="buy">3. Buy Confirm</button>
+      <button type="button" class="st-pill" data-ctrl="screen" data-val="marks">4. Marks</button>
+      <button type="button" class="st-pill" data-ctrl="screen" data-val="tiers">5. Tier Rewards</button>
+      <button type="button" class="st-pill" data-ctrl="screen" data-val="achievements">6. Achievements</button>
+      <button type="button" class="st-pill" data-ctrl="screen" data-val="challenge">7. Weekly Challenge</button>
+      <button type="button" class="st-pill" data-ctrl="screen" data-val="share">8. Share Card</button>
+      <button type="button" class="st-pill" data-ctrl="screen" data-val="proposal">Tab Bar Proposal</button>
+    </nav>
+  </header>
+
+  <main class="studio-stage" id="stage"></main>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
